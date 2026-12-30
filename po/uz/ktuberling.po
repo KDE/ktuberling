@@ -193,7 +193,7 @@ msgid ""
 "The saved file is from an old version of KTuberling and unfortunately cannot "
 "be opened with this version."
 msgstr ""
-"Saqlangan fayl KTuberlingʼning eski versiyasidan bölgani uçun afsuski uşbu "
+"Saqlangan fayl KTuberlingning eski versiyasidan bölgani uçun afsuski uşbu "
 "versiyada oçib bölmaydi."
 
 #: toplevel.cpp:367
